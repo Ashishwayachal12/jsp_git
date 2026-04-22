@@ -1,1 +1,3 @@
 this is f1.txt file modified by third branch
+this is f1.txt modified by first branch
+this is f1.txt modified by second branch
